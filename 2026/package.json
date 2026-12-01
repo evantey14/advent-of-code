@@ -1,8 +1,8 @@
 {
   "name": "2026",
-  "module": "index.js",
-  "type": "module",
   "private": true,
+  "type": "module",
+  "module": "index.js",
   "devDependencies": {
     "@types/bun": "latest"
   },
